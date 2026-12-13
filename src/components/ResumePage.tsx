@@ -209,24 +209,61 @@ const ResumePage = () => {
 
           <div className="cv-project-item">
             <div className="cv-item-header">
-              <h4 className="cv-item-title">AI Vision & Deep Learning Suite</h4>
-              <span className="cv-tech-pill">Python • PyTorch • OpenCV • CNNs</span>
+              <h4 className="cv-item-title">Forma — Gym Workout &amp; Diet Planner</h4>
+              <span className="cv-tech-pill">Next.js 16 • TypeScript • Tailwind CSS • GSAP</span>
             </div>
             <ul className="cv-bullets">
               <li>
-                Engineered high-accuracy convolutional neural network models for real-time
-                visual object detection and feature extraction.
+                Built an evidence-based workout and nutrition platform featuring an interactive
+                anatomical muscle selector, smart split recommender, live workout mode, and
+                1,324+ exercises.
               </li>
               <li>
-                Implemented preprocessing, dataset augmentation, and automated model
-                evaluation pipelines.
+                Integrated Mifflin-St Jeor nutrition planning, barcode/photo food scanning, and
+                live cross-referencing across USDA FoodData Central, Open Food Facts, and IFCT
+                2017 with AI coach guardrails.
               </li>
             </ul>
           </div>
 
           <div className="cv-project-item">
             <div className="cv-item-header">
-              <h4 className="cv-item-title">3D Interactive Web Experience & Physics Sandbox</h4>
+              <h4 className="cv-item-title">HELIX//VAULT — DNA Digital Data Storage System</h4>
+              <span className="cv-tech-pill">React • Vite • Web Workers • AES-256-GCM • IndexedDB</span>
+            </div>
+            <ul className="cv-bullets">
+              <li>
+                Engineered a client-side lossless binary-to-DNA storage system with Gzip
+                pre-compression, 2-bit packed .DNA archives, and homopolymer avoidance in
+                non-blocking Web Workers.
+              </li>
+              <li>
+                Implemented AES-256-GCM + PBKDF2 encryption, point-mutation simulation, and
+                SHA-256 cryptographic integrity verification.
+              </li>
+            </ul>
+          </div>
+
+          <div className="cv-project-item">
+            <div className="cv-item-header">
+              <h4 className="cv-item-title">ChronoLens — Isomorphic Analyst Workstation</h4>
+              <span className="cv-tech-pill">SPARQL • Wikidata • Pydantic v2 • TypeScript</span>
+            </div>
+            <ul className="cv-bullets">
+              <li>
+                Built a comparative historical analysis workstation anchored to live Wikidata
+                SPARQL queries with Pydantic v2 schema validation.
+              </li>
+              <li>
+                Computes isomorphic alignment, divergence index, temporal velocity, and
+                equivalence risk across historical events with JSON and print brief exports.
+              </li>
+            </ul>
+          </div>
+
+          <div className="cv-project-item">
+            <div className="cv-item-header">
+              <h4 className="cv-item-title">3D Interactive Web Experience &amp; Physics Sandbox</h4>
               <span className="cv-tech-pill">React • Three.js • GSAP • Rapier • WebGL</span>
             </div>
             <ul className="cv-bullets">
@@ -243,17 +280,30 @@ const ResumePage = () => {
 
           <div className="cv-project-item">
             <div className="cv-item-header">
-              <h4 className="cv-item-title">OS Process Scheduler Simulator</h4>
-              <span className="cv-tech-pill">C++ • Operating Systems • CPU Scheduling</span>
+              <h4 className="cv-item-title">AI Vision &amp; Deep Learning Suite</h4>
+              <span className="cv-tech-pill">Python • PyTorch • OpenCV • CNNs</span>
             </div>
             <ul className="cv-bullets">
               <li>
-                Built a CPU scheduling engine modeling Round Robin, Shortest Job First (SJF),
-                and Priority Scheduling algorithms.
+                Engineered high-accuracy convolutional neural network models for real-time
+                visual object detection and feature extraction.
               </li>
               <li>
-                Analyzed and optimized metrics including wait times, turnaround latency, and
-                context-switching overhead.
+                Implemented preprocessing, dataset augmentation, and automated model
+                evaluation pipelines.
+              </li>
+            </ul>
+          </div>
+
+          <div className="cv-project-item">
+            <div className="cv-item-header">
+              <h4 className="cv-item-title">Multi-Modal NLP &amp; LLM Pipeline</h4>
+              <span className="cv-tech-pill">Python • Transformers • PyTorch • REST APIs</span>
+            </div>
+            <ul className="cv-bullets">
+              <li>
+                Built natural language processing workflows for semantic analysis, text
+                summarization, and token inference.
               </li>
             </ul>
           </div>
@@ -277,7 +327,24 @@ const ResumePage = () => {
 
           <div className="cv-project-item">
             <div className="cv-item-header">
-              <h4 className="cv-item-title">Discrete Math & Graph Visualizer</h4>
+              <h4 className="cv-item-title">OS Process Scheduler Simulator</h4>
+              <span className="cv-tech-pill">C++ • Operating Systems • CPU Scheduling</span>
+            </div>
+            <ul className="cv-bullets">
+              <li>
+                Built a CPU scheduling engine modeling Round Robin, Shortest Job First (SJF),
+                and Priority Scheduling algorithms.
+              </li>
+              <li>
+                Analyzed and optimized metrics including wait times, turnaround latency, and
+                context-switching overhead.
+              </li>
+            </ul>
+          </div>
+
+          <div className="cv-project-item">
+            <div className="cv-item-header">
+              <h4 className="cv-item-title">Discrete Math &amp; Graph Visualizer</h4>
               <span className="cv-tech-pill">JavaScript • HTML5 Canvas • Graph Theory</span>
             </div>
             <ul className="cv-bullets">
@@ -288,36 +355,6 @@ const ResumePage = () => {
               <li>
                 Enables users to dynamically create weighted nodes and step through algorithmic
                 execution visually.
-              </li>
-            </ul>
-          </div>
-
-          <div className="cv-project-item">
-            <div className="cv-item-header">
-              <h4 className="cv-item-title">Multi-Modal NLP & LLM Pipeline</h4>
-              <span className="cv-tech-pill">Python • Transformers • PyTorch • REST APIs</span>
-            </div>
-            <ul className="cv-bullets">
-              <li>
-                Built natural language processing workflows for semantic analysis, text
-                summarization, and token inference.
-              </li>
-            </ul>
-          </div>
-
-          <div className="cv-project-item">
-            <div className="cv-item-header">
-              <h4 className="cv-item-title">ChronoLens — Isomorphic Analyst Workstation</h4>
-              <span className="cv-tech-pill">SPARQL • Wikidata • Pydantic v2 • TypeScript</span>
-            </div>
-            <ul className="cv-bullets">
-              <li>
-                Built a comparative historical analysis workstation anchored to live Wikidata
-                SPARQL queries with Pydantic v2 schema validation.
-              </li>
-              <li>
-                Computes isomorphic alignment, divergence index, temporal velocity, and
-                equivalence risk across historical events with JSON and print brief exports.
               </li>
             </ul>
           </div>

@@ -8,38 +8,38 @@ gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const projects = [
   {
-    title: "AI Vision & Deep Learning Suite",
-    category: "Machine Learning & AI",
-    tools: "Python, PyTorch, OpenCV, CNNs",
-    image: "/images/projects/ai-vision.jpg",
-    link: "https://github.com/ambativjathin",
+    title: "Forma — Gym Workout & Diet Planner",
+    category: "Full-Stack Fitness & Nutrition",
+    tools: "Next.js 16, TypeScript, Tailwind CSS, GSAP, AI Coach",
+    image: "/images/projects/forma-gym-planner.jpg",
+    link: "https://forma-gym-planner.vercel.app",
+  },
+  {
+    title: "HELIX//VAULT",
+    category: "DNA Digital Data Storage",
+    tools: "React, Vite, Web Workers, AES-256-GCM, IndexedDB",
+    image: "/images/projects/helix-vault.jpg",
+    link: "https://dnastorage.vercel.app",
+  },
+  {
+    title: "ChronoLens",
+    category: "Isomorphic Analyst Workstation",
+    tools: "SPARQL, Wikidata, Pydantic v2, Comparative Chronology",
+    image: "/images/projects/chronolens.jpg",
+    link: "https://chronolens-black.vercel.app/",
   },
   {
     title: "3D Interactive Web Experience",
     category: "Creative Development",
     tools: "React, Three.js, GSAP, Rapier Physics",
     image: "/images/projects/3d-web.jpg",
-    link: "https://github.com/ambativjathin",
+    link: "https://portfolio-jav19.vercel.app",
   },
   {
-    title: "OS Process Scheduler Simulator",
-    category: "Systems & Architecture",
-    tools: "C++, Operating Systems, Scheduling Algorithms",
-    image: "/images/projects/os-scheduler.jpg",
-    link: "https://github.com/ambativjathin",
-  },
-  {
-    title: "Full-Stack Intelligent Web App",
-    category: "Web Platform",
-    tools: "Next.js, TypeScript, Node.js, MongoDB",
-    image: "/images/projects/fullstack-app.jpg",
-    link: "https://github.com/ambativjathin",
-  },
-  {
-    title: "Discrete Math & Graph Visualizer",
-    category: "Algorithms & Mathematics",
-    tools: "JavaScript, HTML5 Canvas, Graph Theory",
-    image: "/images/projects/graph-visualizer.jpg",
+    title: "AI Vision & Deep Learning Suite",
+    category: "Machine Learning & AI",
+    tools: "Python, PyTorch, OpenCV, CNNs",
+    image: "/images/projects/ai-vision.jpg",
     link: "https://github.com/ambativjathin",
   },
   {
@@ -50,10 +50,24 @@ const projects = [
     link: "https://github.com/ambativjathin",
   },
   {
-    title: "ChronoLens",
-    category: "Isomorphic Analyst Workstation",
-    tools: "SPARQL, Wikidata, Pydantic v2, Comparative Chronology",
-    image: "/images/projects/chronolens.jpg",
+    title: "Full-Stack Intelligent Web App",
+    category: "Web Platform",
+    tools: "Next.js, TypeScript, Node.js, MongoDB",
+    image: "/images/projects/fullstack-app.jpg",
+    link: "https://github.com/ambativjathin",
+  },
+  {
+    title: "OS Process Scheduler Simulator",
+    category: "Systems & Architecture",
+    tools: "C++, Operating Systems, Scheduling Algorithms",
+    image: "/images/projects/os-scheduler.jpg",
+    link: "https://github.com/ambativjathin",
+  },
+  {
+    title: "Discrete Math & Graph Visualizer",
+    category: "Algorithms & Mathematics",
+    tools: "JavaScript, HTML5 Canvas, Graph Theory",
+    image: "/images/projects/graph-visualizer.jpg",
     link: "https://github.com/ambativjathin",
   },
 ];
@@ -104,7 +118,7 @@ const Work = () => {
             <div className="work-box" key={index}>
               <div className="work-info">
                 <div className="work-title">
-                  <h3>0{index + 1}</h3>
+                  <h3>{String(index + 1).padStart(2, "0")}</h3>
 
                   <div>
                     <h4>{project.title}</h4>
